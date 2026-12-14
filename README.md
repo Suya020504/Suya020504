@@ -47,7 +47,7 @@
 
 ## 🏆 Awards
 
-2026년 공모전에서 **총 22건**을 수상했습니다. 개인과 팀으로 받은 상을 합한 수치입니다.
+2026년 공모전에서 개인 또는 팀으로 받은 상은 **총 22건**입니다.
 
 **장관상 2건** · [온지붕](https://suya0504.com/projects/on-jibung/) 과학기술정보통신부장관상(대상) · [선택에서 필수로](https://suya0504.com/press.html#press-public-toilet) 행정안전부장관상(최우수상)
 
@@ -57,30 +57,30 @@
 
 [수상 내역과 관련 자료 보기](https://suya0504.com/awards.html)
 
-| 성과 | 대회 | 프로젝트 |
-|:---|:---|:---|
-| 🥇 **대상**<br/>`과학기술정보통신부장관상` | [제3회 미래융합인재 발굴 소프트웨어 챌린지 (일반부)](https://www.etnews.com/20261029000100)<br/><sub>주최 과학기술정보통신부 · 경산시 · 정보통신기획평가원 · 경산이노베이션아카데미</sub> | [온지붕](https://suya0504.com/projects/on-jibung/) — 건축물대장 AI 정제·석면 슬레이트 주택 발굴 |
-| 🥇 **대상**<br/>`서울관광재단 대표이사상` | [2026 비짓서울 API 데이터·AI 활용 아이디어 공모전](https://api.visitseoul.net/support/notice/view/7?lang=ko&pageNo=1)<br/><sub>주최 서울관광재단</sub> | [지금서울](https://suya0504.com/projects/jigeum-seoul/) — 방문 전 관광 정보 안내 |
-| 🏆 **최우수상** | LOTTE AX CHALLENGE 2026<br/><sub>주최 롯데지주 · 롯데웰푸드 (OpenAI 협력)</sub> | [Next Market](https://suya0504.com/projects/next-market/) — K-푸드 수출 후보국과 제품을 고르는 AI 에이전트 |
-| 🏆 **최우수상**<br/>`안양시장상` | [2026 안양시 공공데이터·AI 활용 대학생 경진대회](https://anyang.go.kr/main/selectBbsNttView.do?bbsNo=62&key=259&nttNo=460365)<br/><sub>주최 안양시</sub> | [필지 블랙박스](https://suya0504.com/projects/pilji-blackbox/) — 위반건축물 현장조사 순서와 처분 공문 초안 |
-| 🏆 **최우수상**<br/>`행정안전부장관상` | [제21회 공중화장실 혁신아이디어 공모전](http://www.toilet.or.kr/board/notice?viewMode=view&page=1&idx=1193)<br/><sub>주최 행정안전부 · 한국화장실협회</sub> | 선택에서 필수로 — 공중화장실 표준데이터·조례 대조 점검 |
-| 🏆 **최우수상**<br/>`소방청장상` | [제6회 소방안전 빅데이터 활용 및 아이디어 경진대회](https://bigdata-119.kr/bbs/view?bbsctt_id=580)<br/><sub>주최 소방청 · 서비스개발 부문</sub> | [사각119](https://suya0504.com/projects/sagak119/) — 화재 취약 거처 방문 우선순위 |
-| 🏆 **최우수상** | [2026 서울어린이대공원 AI기반 서비스 아이디어 공모전](https://www.childrenpark-contest.co.kr/view.asp?boardcode=notice&field=&go=&idx=16&keyword=&page=)<br/><sub>주최 서울시설공단</sub> | [공원 AI안내원 나란히](https://suya0504.com/projects/naranhi/) — 공원 이용 안내와 시설 개선 |
-| 🏆 **심층제안 최우수상**<br/>`축산물품질평가원장상` | [2026 축평원 서비스 MEET YOUR IDEA 공모전](https://www.ekape.or.kr/board/view.do?boardInfoNo=0024&boardNo=956&menuId=menu149208)<br/><sub>주최 축산물품질평가원 · 심층 제안 부문</sub> | [다봄](https://suya0504.com/projects/dabom/) — 가격 비교 기능 개선 프로토타입 |
-| 🥈 **우수상**<br/>`국립농업과학원장상` | [2026년 농업환경 공공데이터 활용 친환경농업 논문 경진대회](https://www.digitalorganic.net/news/articleView.html?idxno=48904)<br/><sub>주최 농촌진흥청 국립농업과학원 · 한국유기농업학회</sub> | [심토 질산은 염류로, 생물 기능은 pH로](https://suya0504.com/projects/soil-signals/) — 시설토양 검사 지표 분석 |
-| 🥈 **우수상**<br/>`국민체육진흥공단 이사장상` | [2026년 국민체육진흥공단 공공데이터 활용 경진대회](https://www.kspo.or.kr/kspo/bbs/B0000099/view.do?menuNo=200435&nttId=64368)<br/><sub>주최 국민체육진흥공단 · 서비스 부문</sub> | 먼저봄 — 공공체육시설 건물 단위 우선 점검 지도 |
-| 🥈 **우수상** | AI 기반 지속가능한 통일개발 아이디어 공모전<br/><sub>주최 고려대학교 세종캠퍼스 통일교육선도대학 사업단</sub> | [179 수요지도](https://suya0504.com/projects/demand-map-179/) — 북한 시·군 179곳 수요 지도와 협력카드 초안 |
-| 🥈 **우수작 1위** | [2026년 대구도시개발공사 공공데이터 활용 아이디어 공모](https://www.dudc.or.kr/ko/page.do?appId=notice&board_idx=8998&cmd=2&mnu_uid=100&pageNo=1)<br/><sub>주최 대구도시개발공사</sub> | 매입임대주택 예측정비 플랫폼 나이테 |
-| 🥈 **우수상**<br/>`한국과학기술정보연구원장상` | [개방형 XR 협업 플랫폼 서비스 아이디어 도출 경진대회](https://www.kisti.re.kr/notifications/post/notice/7052)<br/><sub>주최 한국과학기술정보연구원(KISTI)</sub> | 같은 장면, 다른 정보 |
-| 🥈 **우수상**<br/>`한국문화관광연구원장상` | [2026 관광데이터 분석 포스터 공모전](https://know.tour.go.kr/customer/contestevent/detail19Re.do?seq=29714)<br/><sub>주최 한국문화관광연구원</sub> | [사람은 오는데, 왜 머물지 않을까?](https://suya0504.com/projects/tourism-stay-gap/) — 관광 체류 격차 분석 |
-| 🥈 **우수상** | 역사 내외 디지털 광고 사업화 및 성과 측정 아이디어 공모전<br/><sub>주최 (주)비전잇 · 2위</sub> | RAILIFT NEXT |
-| 🥈 **우수상**<br/>`단국대학교 총장상` | [인문학, AI를 만나 지도를 그리다](https://webzine.dankook.ac.kr/news/articleView.html?idxno=1107)<br/><sub>주최 단국대학교 HUSS 사업단</sub> | [같은 이름, 다른 기억](https://suya0504.com/projects/same-name-memory/) — 여러 지역의 맥락을 비교한 지도 |
-| 🥉 **장려상**<br/>`농촌진흥청장상` | [2026 농산물 소득조사·농식품 소비정보 데이터 활용 아이디어 경진대회](https://www.youngnong.co.kr/news/articleView.html?idxno=72162)<br/><sub>주최 농촌진흥청 · 농산물 소득조사 부문</sub> | 도·가온이 같은 농가끼리 비교하는 경영비 기준표 — 51개 세부 작목 경영비·소득률 분석 |
-| 🥉 **장려상**<br/>`대한지역사회영양학회장상` | [2026 국가표준식품성분DB 활용 아이디어 공모전](https://koscom.or.kr/main/sub.html?Mode=view&boardID=www26&num=1263)<br/><sub>주최 농촌진흥청 국립식량과학원 · 대한지역사회영양학회</sub> | 간 맞춤표 — 식품코드 기준표·나트륨 식단표 · 팀장 |
-| 🥉 **장려상**<br/>`충북인공지능산업협회장상` | [제13회 전국 ICT융합 공모전](https://www.ictfestival.or.kr/board/view/UZf80/36307)<br/><sub>주최 충북과학기술혁신원 · 충북인공지능산업협회</sub> | [바람의 지도](https://suya0504.com/projects/wind-map/) — 바깥놀이 전 대기질 확인 |
-| 🥉 **장려상**<br/>`한국임업진흥원장상` | [2026 임업통계 활용 경진대회](https://www.kofpi.or.kr/notice/notice_01view.do?bb_seq=12522)<br/><sub>주최 산림청 · 한국임업진흥원 · 아이디어 부문</sub> | [산촌 순환지수(FCI) · 이음숲](https://suya0504.com/projects/fci-ieumsup/) — 산촌 방문·공급 지표 분석 |
-| 🎖️ **입선** | [2026 장애인 분야 해커톤 「장애 플러스 기술」](https://www.kfpd.org/52/120)<br/><sub>주최 교육부 · 한국장애인재단</sub> | [말잇다 · VOICE MATE](https://suya0504.com/projects/malitda/) — 디지털 포용 분야 · 입선 |
-| 🎖️ **입선**<br/>`달서구청장상` | [2026 달서 전국 대학생 AI활용 아이디어 콘테스트](https://www.dalseo.daegu.kr/index.do?menu_id=00002729)<br/><sub>주최 대구광역시 달서구</sub> | [달서 미리온(ON)](https://suya0504.com/projects/mirion/) — 복지 안내 공공서비스 설계 |
+| 수상 내역 | 프로젝트 |
+|:---|:---|
+| 🥇 **대상** · `과학기술정보통신부장관상`<br/>[제3회 미래융합인재 발굴 소프트웨어 챌린지 (일반부)](https://www.etnews.com/20261029000100)<br/><sub>주최 과학기술정보통신부 · 경산시 · 정보통신기획평가원 · 경산이노베이션아카데미</sub> | [온지붕](https://suya0504.com/projects/on-jibung/) — 건축물대장 AI 정제·석면 슬레이트 주택 발굴 |
+| 🥇 **대상** · `서울관광재단 대표이사상`<br/>[2026 비짓서울 API 데이터·AI 활용 아이디어 공모전](https://api.visitseoul.net/support/notice/view/7?lang=ko&pageNo=1)<br/><sub>주최 서울관광재단</sub> | [지금서울](https://suya0504.com/projects/jigeum-seoul/) — 방문 전 관광 정보 안내 |
+| 🏆 **최우수상**<br/>LOTTE AX CHALLENGE 2026<br/><sub>주최 롯데지주 · 롯데웰푸드 (OpenAI 협력)</sub> | [Next Market](https://suya0504.com/projects/next-market/) — K-푸드 수출 후보국과 제품을 고르는 AI 에이전트 |
+| 🏆 **최우수상** · `안양시장상`<br/>[2026 안양시 공공데이터·AI 활용 대학생 경진대회](https://anyang.go.kr/main/selectBbsNttView.do?bbsNo=62&key=259&nttNo=460365)<br/><sub>주최 안양시</sub> | [필지 블랙박스](https://suya0504.com/projects/pilji-blackbox/) — 위반건축물 현장조사 순서와 처분 공문 초안 |
+| 🏆 **최우수상** · `행정안전부장관상`<br/>[제21회 공중화장실 혁신아이디어 공모전](http://www.toilet.or.kr/board/notice?viewMode=view&page=1&idx=1193)<br/><sub>주최 행정안전부 · 한국화장실협회</sub> | 선택에서 필수로 — 공중화장실 표준데이터·조례 대조 점검 |
+| 🏆 **최우수상** · `소방청장상`<br/>[제6회 소방안전 빅데이터 활용 및 아이디어 경진대회](https://bigdata-119.kr/bbs/view?bbsctt_id=580)<br/><sub>주최 소방청 · 서비스개발 부문</sub> | [사각119](https://suya0504.com/projects/sagak119/) — 화재 취약 거처 방문 우선순위 |
+| 🏆 **최우수상**<br/>[2026 서울어린이대공원 AI기반 서비스 아이디어 공모전](https://www.childrenpark-contest.co.kr/view.asp?boardcode=notice&field=&go=&idx=16&keyword=&page=)<br/><sub>주최 서울시설공단</sub> | [공원 AI안내원 나란히](https://suya0504.com/projects/naranhi/) — 공원 이용 안내와 시설 개선 |
+| 🏆 **심층제안 최우수상** · `축산물품질평가원장상`<br/>[2026 축평원 서비스 MEET YOUR IDEA 공모전](https://www.ekape.or.kr/board/view.do?boardInfoNo=0024&boardNo=956&menuId=menu149208)<br/><sub>주최 축산물품질평가원 · 심층 제안 부문</sub> | [다봄](https://suya0504.com/projects/dabom/) — 가격 비교 기능 개선 프로토타입 |
+| 🥈 **우수상** · `국립농업과학원장상`<br/>[2026년 농업환경 공공데이터 활용 친환경농업 논문 경진대회](https://www.digitalorganic.net/news/articleView.html?idxno=48904)<br/><sub>주최 농촌진흥청 국립농업과학원 · 한국유기농업학회</sub> | [심토 질산은 염류로, 생물 기능은 pH로](https://suya0504.com/projects/soil-signals/) — 시설토양 검사 지표 분석 |
+| 🥈 **우수상** · `국민체육진흥공단 이사장상`<br/>[2026년 국민체육진흥공단 공공데이터 활용 경진대회](https://www.kspo.or.kr/kspo/bbs/B0000099/view.do?menuNo=200435&nttId=64368)<br/><sub>주최 국민체육진흥공단 · 서비스 부문</sub> | 먼저봄 — 공공체육시설 건물 단위 우선 점검 지도 |
+| 🥈 **우수상**<br/>AI 기반 지속가능한 통일개발 아이디어 공모전<br/><sub>주최 고려대학교 세종캠퍼스 통일교육선도대학 사업단</sub> | [179 수요지도](https://suya0504.com/projects/demand-map-179/) — 북한 시·군 179곳 수요 지도와 협력카드 초안 |
+| 🥈 **우수작 1위**<br/>[2026년 대구도시개발공사 공공데이터 활용 아이디어 공모](https://www.dudc.or.kr/ko/page.do?appId=notice&board_idx=8998&cmd=2&mnu_uid=100&pageNo=1)<br/><sub>주최 대구도시개발공사</sub> | 매입임대주택 예측정비 플랫폼 나이테 |
+| 🥈 **우수상** · `한국과학기술정보연구원장상`<br/>[개방형 XR 협업 플랫폼 서비스 아이디어 도출 경진대회](https://www.kisti.re.kr/notifications/post/notice/7052)<br/><sub>주최 한국과학기술정보연구원(KISTI)</sub> | 같은 장면, 다른 정보 |
+| 🥈 **우수상** · `한국문화관광연구원장상`<br/>[2026 관광데이터 분석 포스터 공모전](https://know.tour.go.kr/customer/contestevent/detail19Re.do?seq=29714)<br/><sub>주최 한국문화관광연구원</sub> | [사람은 오는데, 왜 머물지 않을까?](https://suya0504.com/projects/tourism-stay-gap/) — 관광 체류 격차 분석 |
+| 🥈 **우수상**<br/>역사 내외 디지털 광고 사업화 및 성과 측정 아이디어 공모전<br/><sub>주최 (주)비전잇 · 2위</sub> | RAILIFT NEXT |
+| 🥈 **우수상** · `단국대학교 총장상`<br/>[인문학, AI를 만나 지도를 그리다](https://webzine.dankook.ac.kr/news/articleView.html?idxno=1107)<br/><sub>주최 단국대학교 HUSS 사업단</sub> | [같은 이름, 다른 기억](https://suya0504.com/projects/same-name-memory/) — 여러 지역의 맥락을 비교한 지도 |
+| 🥉 **장려상** · `농촌진흥청장상`<br/>[2026 농산물 소득조사·농식품 소비정보 데이터 활용 아이디어 경진대회](https://www.youngnong.co.kr/news/articleView.html?idxno=72162)<br/><sub>주최 농촌진흥청 · 농산물 소득조사 부문</sub> | 도·가온이 같은 농가끼리 비교하는 경영비 기준표 — 51개 세부 작목 경영비·소득률 분석 |
+| 🥉 **장려상** · `대한지역사회영양학회장상`<br/>[2026 국가표준식품성분DB 활용 아이디어 공모전](https://koscom.or.kr/main/sub.html?Mode=view&boardID=www26&num=1263)<br/><sub>주최 농촌진흥청 국립식량과학원 · 대한지역사회영양학회</sub> | 간 맞춤표 — 식품코드 기준표·나트륨 식단표 · 팀장 |
+| 🥉 **장려상** · `충북인공지능산업협회장상`<br/>[제13회 전국 ICT융합 공모전](https://www.ictfestival.or.kr/board/view/UZf80/36307)<br/><sub>주최 충북과학기술혁신원 · 충북인공지능산업협회</sub> | [바람의 지도](https://suya0504.com/projects/wind-map/) — 바깥놀이 전 대기질 확인 |
+| 🥉 **장려상** · `한국임업진흥원장상`<br/>[2026 임업통계 활용 경진대회](https://www.kofpi.or.kr/notice/notice_01view.do?bb_seq=12522)<br/><sub>주최 산림청 · 한국임업진흥원 · 아이디어 부문</sub> | [산촌 순환지수(FCI) · 이음숲](https://suya0504.com/projects/fci-ieumsup/) — 산촌 방문·공급 지표 분석 |
+| 🎖️ **입선**<br/>[2026 장애인 분야 해커톤 「장애 플러스 기술」](https://www.kfpd.org/52/120)<br/><sub>주최 교육부 · 한국장애인재단</sub> | [말잇다 · VOICE MATE](https://suya0504.com/projects/malitda/) — 디지털 포용 분야 · 입선 |
+| 🎖️ **입선** · `달서구청장상`<br/>[2026 달서 전국 대학생 AI활용 아이디어 콘테스트](https://www.dalseo.daegu.kr/index.do?menu_id=00002729)<br/><sub>주최 대구광역시 달서구</sub> | [달서 미리온(ON)](https://suya0504.com/projects/mirion/) — 복지 안내 공공서비스 설계 |
 
 ## 📰 Press
 
